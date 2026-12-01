@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GOOD COMPANY — independent cannabis culture, people, music, food, art and ideas.">
+<meta name="theme-color" content="#111111">
+<title>GOOD COMPANY — Cannabis, Culture & Everything Around It</title>
+<style>
+:root{--ink:#111;--paper:#f3f1eb;--red:#E53935;--muted:#85858B;--line:#55545a;--blue:#315BEA}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1240px,calc(100% - 44px));margin:auto}
+.topline{background:var(--ink);color:#fff;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:9px 0}
+.topline .wrap{display:flex;justify-content:space-between;gap:16px}
+header{border-bottom:1px solid var(--ink)}
+.masthead{display:flex;align-items:center;justify-content:space-between;padding:25px 0 19px;gap:20px}
+.logo{font-weight:1000;letter-spacing:-.075em;line-height:.78;font-size:clamp(38px,6vw,76px);text-transform:uppercase}
+.logo span{color:var(--red)}
+.tagline{font-size:10px;letter-spacing:.16em;text-transform:uppercase;text-align:right;line-height:1.6;font-weight:700}
+.nav{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);min-height:45px}
+.navlinks{display:flex;gap:26px;align-items:center}
+.nav a,.nav button{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.nav a:hover{color:var(--red)}
+.search-btn{border:0;background:none;cursor:pointer;padding:12px 0}
+.mobile-menu{display:none;border:0;background:none;font-weight:900;text-transform:uppercase;letter-spacing:.12em}
+.ticker{background:var(--red);color:white;overflow:hidden;white-space:nowrap;padding:10px 0;font-size:10px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+.ticker span{padding-right:36px}
+main{padding:27px 0 70px}
+.eyebrow{font-size:10px;letter-spacing:.17em;text-transform:uppercase;font-weight:900;color:var(--red)}
+.hero{display:grid;grid-template-columns:1.55fr .85fr;gap:18px;margin-bottom:34px}
+.hero-main{min-height:440px;background:#20201e;color:white;position:relative;overflow:hidden;display:flex;align-items:end;padding:34px}
+.hero-main:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 72% 28%,#5d302a 0,transparent 33%),linear-gradient(135deg,#272725 0%,#111 65%);opacity:1}
+.hero-main:after{content:"GC";position:absolute;right:-15px;top:-70px;font-size:clamp(180px,32vw,430px);font-weight:1000;letter-spacing:-.12em;color:rgba(255,255,255,.045);line-height:1}
+.hero-copy{position:relative;z-index:1;max-width:680px}
+.hero-copy .eyebrow{color:#ff6157}
+.hero h1{font-size:clamp(38px,6vw,78px);letter-spacing:-.065em;line-height:.91;margin:14px 0 18px;text-transform:uppercase;max-width:700px}
+.hero p{font-size:14px;line-height:1.6;color:#d0cec8;max-width:520px;margin:0 0 22px}
+.text-link{display:inline-flex;gap:10px;align-items:center;font-size:10px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;border-bottom:2px solid var(--red);padding-bottom:7px}
+.hero-side{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+.side-story{position:relative;min-height:210px;padding:23px;display:flex;flex-direction:column;justify-content:end;overflow:hidden;color:#fff;background:#34332f}
+.side-story:nth-child(2){background:#d8d1c3;color:#111}
+.side-story:before{content:"";position:absolute;width:220px;height:220px;border:1px solid currentColor;border-radius:50%;right:-40px;top:-85px;opacity:.16;box-shadow:0 0 0 22px transparent,0 0 0 23px currentColor,0 0 0 46px transparent,0 0 0 47px currentColor}
+.side-story:nth-child(2):before{width:180px;height:180px;right:-20px;top:-60px}
+.side-story>*{position:relative}
+.side-story h2{font-size:clamp(22px,3vw,34px);line-height:.98;letter-spacing:-.05em;text-transform:uppercase;margin:10px 0}
+.side-story .eyebrow{color:#ff6157}.side-story:nth-child(2) .eyebrow{color:var(--red)}
+.section-head{display:flex;align-items:end;justify-content:space-between;border-top:2px solid var(--ink);padding:13px 0 16px;margin:30px 0 0}
+.section-head h2{font-size:25px;letter-spacing:-.06em;text-transform:uppercase;margin:0}
+.section-head small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 17px}
+.filter{border:1px solid var(--ink);padding:8px 12px;background:transparent;font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.filter.active,.filter:hover{background:var(--ink);color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 18px}
+.story{border-top:1px solid var(--line);padding-top:10px}
+.art{height:190px;position:relative;overflow:hidden;background:#d6d1c6;margin-bottom:13px;display:flex;align-items:center;justify-content:center}
+.art:before,.art:after{content:"";position:absolute;border:1px solid rgba(0,0,0,.22);border-radius:50%;width:170px;height:170px}
+.art:after{width:120px;height:120px}
+.art .art-word{font-size:clamp(45px,7vw,88px);font-weight:1000;letter-spacing:-.1em;z-index:1}
+.art.red{background:#e74639;color:#151515}.art.dark{background:#252522;color:#e9e5da}.art.blue{background:#3156c8;color:#f1eee6}.art.sand{background:#c7b89d;color:#25231f}.art.dark:before,.art.dark:after{border-color:rgba(255,255,255,.22)}
+.story .category{font-size:9px;color:var(--red);font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+.story h3{font-size:23px;line-height:1.02;letter-spacing:-.055em;text-transform:uppercase;margin:8px 0}
+.story p{font-size:12px;line-height:1.55;color:#55534d;margin:0 0 12px}
+.meta{font-size:9px;color:var(--muted);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.story[hidden]{display:none}
+.feature-band{margin:54px 0 35px;background:var(--ink);color:white;padding:30px;display:grid;grid-template-columns:1.2fr 1fr;gap:25px;align-items:center}
+.feature-band h2{font-size:clamp(30px,5vw,54px);line-height:.9;letter-spacing:-.07em;text-transform:uppercase;margin:10px 0}
+.feature-band p{font-size:13px;line-height:1.6;color:#c8c6bf;max-width:500px}
+.signup{border-left:1px solid #555;padding-left:25px}
+.signup label{font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:10px}
+.signup-row{display:flex;gap:7px}
+.signup input{width:100%;min-width:0;background:transparent;border:1px solid #777;color:white;padding:12px;font-size:12px}
+.signup button{background:var(--red);border:0;color:#fff;padding:0 15px;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.note{font-size:10px!important;color:#999!important}
+footer{background:#111;color:#eee;padding:30px 0}
+.foot{display:flex;justify-content:space-between;gap:20px;align-items:end}
+.foot .logo{font-size:42px}.foot p{font-size:10px;color:#aaa;line-height:1.6;text-align:right}
+.search-panel{display:none;padding:15px 0;border-top:1px solid var(--line)}
+.search-panel.open{display:block}.search-panel input{width:100%;padding:12px;border:1px solid var(--ink);background:transparent}
+@media(max-width:760px){.wrap{width:min(100% - 28px,1240px)}.topline .wrap span:last-child{display:none}.masthead{padding:19px 0}.tagline{font-size:8px}.nav{align-items:flex-start;padding:9px 0}.navlinks{display:none;flex-direction:column;align-items:flex-start;gap:14px;padding:14px 0}.navlinks.open{display:flex}.mobile-menu{display:block;padding:10px 0}.nav{flex-wrap:wrap}.search-btn{margin-left:auto}.hero{grid-template-columns:1fr}.hero-main{min-height:400px;padding:24px}.hero-side{grid-template-columns:1fr 1fr;grid-template-rows:auto}.side-story{min-height:190px;padding:16px}.side-story h2{font-size:22px}.grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}.art{height:145px}.story h3{font-size:19px}.feature-band{grid-template-columns:1fr;padding:23px}.signup{border-left:0;border-top:1px solid #555;padding:20px 0 0}.foot{align-items:start;flex-direction:column}.foot p{text-align:left}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.art{height:190px}.hero-side{grid-template-columns:1fr}.side-story{min-height:170px}.hero h1{font-size:43px}.section-head h2{font-size:22px}}
+
+/* GOOD COMPANY brand-pack refinement */
+:root{--ink:#111114;--paper:#F4F4F1;--red:#E53935;--muted:#85858B;--line:#55545a;--blue:#315BEA}
+.logo{font-family:Impact,"Arial Black",Arial,sans-serif;font-style:italic;font-weight:1000;letter-spacing:-.075em;text-transform:uppercase}
+.logo span{color:var(--red)}
+.topline{background:#111114}
+.masthead{padding:27px 0 22px}
+.tagline{font-family:Arial,Helvetica,sans-serif;letter-spacing:.22em}
+.hero-main{background:#111114}
+.hero-main:before{background:radial-gradient(ellipse at 78% 10%,rgba(133,133,139,.28) 0,transparent 34%),linear-gradient(125deg,#111114 0%,#050505 72%)}
+.hero-main:after{content:"✦";font-family:Arial,sans-serif;font-size:clamp(150px,24vw,330px);font-weight:400;letter-spacing:0;right:3%;top:2%;color:rgba(229,57,53,.13)}
+.hero h1,.side-story h2,.section-head h2,.story h3,.feature-band h2{font-family:Impact,"Arial Black",Arial,sans-serif;font-style:italic;font-weight:1000;letter-spacing:-.035em}
+.hero h1{text-transform:uppercase}
+.eyebrow,.category,.meta,.nav a,.nav button,.text-link,.filter,.section-head small{font-family:Arial,Helvetica,sans-serif;letter-spacing:.18em}
+.ticker{background:var(--red)}
+.side-story:nth-child(2){background:#F4F4F1}
+.side-story:before{border-radius:0;transform:rotate(45deg)}
+.art{background:#85858B}
+.art.red{background:#E53935}
+.art.dark{background:#111114}
+.art.blue{background:#315BEA}
+.art.sand{background:#F4F4F1}
+.art .art-word{font-family:Impact,"Arial Black",Arial,sans-serif;font-style:italic;text-transform:uppercase}
+.feature-band{background:#111114}
+.feature-band h2{font-style:italic}
+.signup button{background:#E53935}
+footer{background:#111114}
+@media(max-width:760px){.masthead{padding:21px 0 18px}}
+
+</style>
+</head>
+<body>
+<div class="topline"><div class="wrap"><span>Independent cannabis culture publication</span><span>Culture · People · Ideas · Since day one</span></div></div>
+<header>
+  <div class="wrap">
+    <div class="masthead">
+      <a class="logo" href="#" aria-label="Good Company home">GOOD<br><span>COMPANY.</span></a>
+      <div class="tagline">CULTURE.<br>COMMUNITY.<br>CANNABIS.<br>GOOD COMPANY.</div>
+    </div>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="mobile-menu" id="menuToggle" aria-expanded="false">Menu +</button>
+      <div class="navlinks" id="navlinks">
+        <a href="#latest">Latest</a><a href="#culture">Culture</a><a href="#people">People</a><a href="#industry">Industry</a><a href="#features">Features</a><a href="#about">About</a>
+      </div>
+      <button class="search-btn" id="searchToggle" aria-label="Open search">SEARCH ↗</button>
+    </nav>
+    <div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search stories, topics, culture..." aria-label="Search stories"></div>
+  </div>
+</header>
+<div class="ticker"><div class="wrap"><span>GOOD COMPANY — INDEPENDENT BY NATURE</span><span>✳ CULTURE OVER HYPE</span><span>✳ STORIES WORTH PASSING AROUND</span><span>✳ GOOD COMPANY — INDEPENDENT BY NATURE</span></div></div>
+<main class="wrap">
+  <section class="hero" id="latest">
+    <article class="hero-main">
+      <div class="hero-copy">
+        <div class="eyebrow">Independent cannabis culture media</div>
+        <h1>For the<br>culture<span style="color:#E53935">.</span></h1>
+        <p>Culture. Community. Cannabis. An independent look at the people, sounds, flavors and ideas shaping the world around the plant.</p>
+        <a class="text-link" href="#stories">Explore the publication <b>↗</b></a>
+      </div>
+    </article>
+    <div class="hero-side">
+      <article class="side-story" id="culture"><div class="eyebrow">01 / Culture</div><h2>It’s a whole world. Start looking around.</h2><a class="text-link" href="#stories">Explore culture ↗</a></article>
+      <article class="side-story" id="people"><div class="eyebrow">02 / People</div><h2>The voices behind the culture.</h2><a class="text-link" href="#stories">Meet the people ↗</a></article>
+    </div>
+  </section>
+
+  <div class="section-head" id="stories"><h2>On the radar</h2><small>Ideas, perspectives & things worth a look</small></div>
+  <div class="filters" role="group" aria-label="Filter stories">
+    <button class="filter active" data-filter="all">All stories</button><button class="filter" data-filter="culture">Culture</button><button class="filter" data-filter="people">People</button><button class="filter" data-filter="industry">Industry</button><button class="filter" data-filter="features">Features</button>
+  </div>
+  <section class="grid" id="storyGrid">
+    <article class="story" data-category="culture"><div class="art red"><span class="art-word">SOUND</span></div><div class="category">Culture / Music</div><h3>The soundtrack has always been part of the story</h3><p>From basement sessions to festival stages, music and cannabis have shared cultural space for generations.</p><div class="meta">Editor's note · 4 min read</div></article>
+    <article class="story" data-category="people"><div class="art dark"><span class="art-word">PEOPLE</span></div><div class="category">People / Conversation</div><h3>Meet the makers moving the culture forward</h3><p>A series about the artists, growers, cooks, builders and independent voices worth knowing.</p><div class="meta">Interview series · Coming soon</div></article>
+    <article class="story" data-category="culture"><div class="art blue"><span class="art-word">GOOD</span></div><div class="category">Culture / Food</div><h3>Good taste goes beyond what’s in the jar</h3><p>Food, hospitality and the rituals that bring people together around a shared table.</p><div class="meta">Culture desk · Coming soon</div></article>
+    <article class="story" data-category="industry" id="industry"><div class="art sand"><span class="art-word">SHIFT</span></div><div class="category">Industry / Perspective</div><h3>The business is changing. The culture is bigger.</h3><p>Looking past the headlines to understand the people and decisions shaping the wider industry.</p><div class="meta">Industry desk · Coming soon</div></article>
+    <article class="story" data-category="features" id="features"><div class="art dark"><span class="art-word">FIELD</span></div><div class="category">Features / Long read</div><h3>Beyond the dispensary: where culture actually lives</h3><p>A wider lens on art, design, fashion, community and the creative worlds intersecting with cannabis.</p><div class="meta">Feature desk · Coming soon</div></article>
+    <article class="story" data-category="culture"><div class="art red"><span class="art-word">GENETICS</span></div><div class="category">Culture / Plant</div><h3>Names, stories and the genetics we remember</h3><p>Strain culture is part history, part word-of-mouth and part the people who keep those stories alive.</p><div class="meta">Plant desk · Coming soon</div></article>
+  </section>
+
+  <section class="feature-band" id="about">
+    <div><div class="eyebrow">A note from the editors</div><h2>GOOD COMPANY.<br>FOR THE CULTURE.</h2><p>GOOD COMPANY is an independent cannabis culture publication. We cover the culture around the plant — its people, music, food, art, ideas and evolving industry — with curiosity and an open mind.</p><a class="text-link" href="mailto:hello@goodcompany.example?subject=GOOD%20COMPANY%20Inquiry">Get in touch ↗</a></div>
+    <form class="signup" id="signupForm"><label for="email">Get the good stuff in your inbox</label><div class="signup-row"><input id="email" type="email" placeholder="Your email address" required><button type="submit">Join us ↗</button></div><p class="note" id="signupNote">Newsletter signup is a placeholder until an email service is connected. Submitting opens your email app.</p></form>
+  </section>
+</main>
+<footer><div class="wrap foot"><a class="logo" href="#">GOOD<br><span>COMPANY.</span></a><p>INDEPENDENT CANNABIS CULTURE<br>© <span id="year"></span> GOOD COMPANY. ALL RIGHTS RESERVED.</p></div></footer>
+<script>
+const menu=document.getElementById('menuToggle'), links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.textContent=open?'Menu −':'Menu +'});
+document.getElementById('searchToggle').addEventListener('click',()=>{document.getElementById('searchPanel').classList.toggle('open');document.getElementById('searchInput').focus()});
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.story').forEach(card=>card.hidden=!(f==='all'||card.dataset.category===f))}));
+document.getElementById('searchInput').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.story').forEach(card=>card.hidden=!card.innerText.toLowerCase().includes(q))});
+document.getElementById('signupForm').addEventListener('submit',e=>{e.preventDefault();const email=document.getElementById('email').value;window.location.href='mailto:hello@goodcompany.example?subject=Newsletter%20Signup&body=Please%20add%20me%20to%20the%20GOOD%20COMPANY%20newsletter.%20My%20email%20is%20'+encodeURIComponent(email)});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
